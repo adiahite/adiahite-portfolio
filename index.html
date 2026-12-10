@@ -7,7 +7,7 @@
     <meta charset="UTF-8">
     <!-- displays properly based on user's device -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> JavaScript</title>
+    <title> Adia Hite - Portfolio</title>
     <link rel="stylesheet" href="CSS/style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,22 +22,29 @@
 <body>
     <div class="header">
         <nav>
-            <a href="index.html">ABOUT</a>
-            <a href="index.html">SKILLS</a>
-            <a href="index.html">PROJECTS</a>
-            <a href="index.html">CONTACT</a>
+            <a href="#about-me">ABOUT</a>
+            <a href="#my-skills">SKILLS</a>
+            <a href="#my-projects">PROJECTS</a>
+            <a href="#my-contact">CONTACT</a>
         </nav>
         <div class="webTitle">ADIA HITE</div>
     </div>
 
     <div class="container1">
-        <div class="section-title">
-            <h2>About Me</h2>
-            <div class="horizontal-line"></div>
-        </div>
+        <section id="about-me">
+            <div class="section-title">
+                <h2>About Me</h2>
+                <div class="horizontal-line"></div>
+            </div>
+        </section>
         <div class="about">
-            <p>This contains all about me</p>
+            <p>Hello! I'm in my second year of Computer Science
+                at North Idaho College. I'm working towards a
+                bachelor's, with the hopes of entering into a career
+                in the field of data analysis and
+                research.</p>
         </div>
+        <section id="my-skills"></section>
         <div class="section-title">
             <h2>Skills</h2>
             <div class="horizontal-line"></div>
@@ -53,38 +60,49 @@
             <h2>Projects</h2>
             <div class="horizontal-line"></div>
         </div>
+        <section id="my-projects"></section>
         <div class="projects">
             <div class="project-box">
-                <div class="project-title">project1</div>
-                <div class="project-desc">description of project 1description of project 1description of project
-                    1description of project 1description of project 1</div>
-                <a class="project-link" href="https://github.com/Pethomps/DuckHunting" target="_blank">GitHub</a>
+                <div class="project-title">Portfolio Website</div>
+                <div class="project-desc">This portfolio website. Made with HTML,
+                    CSS, and JavaScript.
+                </div>
+                <a class="project-link" href="https://github.com/adiahite/adiahite-portfolio" target="_blank">GitHub</a>
             </div>
             <div class="project-box">
-                <div class="project-title">project2</div>
-                <div class="project-desc">description of project2</div>
-                <a class="project-link" href="https://github.com/Pethomps/DuckHunting" target="_blank">GitHub</a>
+                <div class="project-title">LC3 Tic-Tac-Toe</div>
+                <div class="project-desc">Tic-tac-toe game made using LC3 assembly
+                    language, demonstrating understanding of low-level programming
+                    and memory management. Includes subroutines, input/output,
+                    memory management, and branching.</div>
+                <a class="project-link" href="https://github.com/adiahite/LC3-TicTacToe" target="_blank">GitHub</a>
             </div>
             <div class="project-box">
-                <div class="project-title">project1</div>
-                <div class="project-desc">description of project3</div>
+                <div class="project-title">Duck Hunting</div>
+                <div class="project-desc">The user is looking down-range at a
+                    set of ducks that need to be hit. Accurate shots are rewarded
+                    with explosive results and points are tallied up. Will you be
+                    able to beat the high score with limited time?!</div>
                 <a class="project-link" href="https://github.com/Pethomps/DuckHunting" target="_blank">GitHub</a>
             </div>
         </div>
     </div>
 
     <div class="container2">
+        <section id="my-contact"></section>
         <div class="contact-title">
             <div class="horizontal-line"></div>
             <h2>Contact Me</h2>
             <div class="horizontal-line"></div>
         </div>
-
+        <div class="email-section">
+            <div class="my-email">student@nic.edu</div>
+            <button id="copy-email">copy</button>
+            <span id ="copyMessage"></span>
+        </div>
+        <script src="js/script.js"></script>
     </div>
 </body>
-
-
-
 
 
 </html>
